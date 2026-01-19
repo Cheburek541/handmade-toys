@@ -1,0 +1,291 @@
+/* ===== RESET / BASE ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+:root {
+  --bg-color: #f6f2ee;
+  --accent-color: #d17a5b;
+  --text-color: #2b2b2b;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Nunito', sans-serif;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+  font-weight: 700;
+}
+
+a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-color);
+}
+
+/* ===== HEADER ===== */
+.site-header {
+  background: #fff;
+  padding: 10px 20px;
+  border-bottom: 1px solid #e0d8d2;
+}
+
+.header-top {
+  display: flex;
+  align-items: center; /* вертикальное выравнивание */
+  gap: 15px; /* расстояние между лого и названием */
+}
+
+.logo {
+  height: 120px;
+}
+
+.site-name {
+  font-size: 28px;
+  font-weight: 300;
+  color: var(--accent-color);
+}
+
+
+/* ===== NAVIGATION ===== */
+.main-nav {
+  margin-top: 15px;
+}
+
+.main-nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav a {
+  font-weight: 500;
+}
+
+/* ===== MAIN ===== */
+main {
+  flex: 1;
+  padding: 40px;
+}
+
+section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ===== BUTTONS ===== */
+.button,
+button {
+  display: inline-block;
+  background: var(--accent-color);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button:hover,
+button:hover {
+  background: #b7654a;
+}
+
+/* ===== PRODUCTS ===== */
+.product {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  max-width: 300px;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--accent-color);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+ @media (max-width: 768px) {
+
+  .main-nav {
+    background-color: #f1e8e2; 
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .main-nav a {
+    font-size: 16px;
+    padding: 8px 20px;
+    border-radius: 15px;
+    transition: background 0.3s;
+  }
+
+  .main-nav a:hover {
+    background-color: rgba(209, 122, 91, 0.15);
+  }
+
+
+  .header-top {
+    justify-content: center;
+  }
+}
+
+
+/* Polecane produkty */
+.featured h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.product {
+  background: #fff;
+  padding: 15px;
+  border-radius: 15px;
+  max-width: 250px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+
+
+
+/* Активная страница меню */
+nav a.active {
+  color: var(--accent-color);
+  font-weight: bold;
+  border-bottom: 2px solid var(--accent-color);
+}
+.info-box {
+  background-color: #fff;
+  padding: 25px 30px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+}
+.info-box:hover {
+  transform: translateY(-3px);
+
+}
+.info-box h3 {
+  color: var(--accent-color);
+  margin-bottom: 15px;
+}
+
+.info-box ul {
+  list-style: disc inside;
+  line-height: 1.6;
+}
+
+/* ===== PRODUCT DETAIL ===== */
+.product-detail {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.product-detail-grid {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.product-detail-grid img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+.product-info {
+  max-width: 500px;
+}
+
+.product-info ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+ .product-images {
+  max-width: 400px;
+}
+
+.product-images .main-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.thumbnails {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.thumbnails img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.thumbnails img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}

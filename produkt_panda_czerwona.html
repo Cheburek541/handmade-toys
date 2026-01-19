@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Szop – Maskotki Handmade</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <img src="logo.png" alt="Maskotki Handmade – logo" class="logo">
+    <div class="site-name">Maskotki Handmade</div>
+  </div>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Strona główna</a></li>
+      <li><a href="sklep.html">Kolekcja</a></li>
+      <li><a href="o-mnie.html">Instrukcje i materiały</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="product-detail-grid">
+    <div class="product-images">
+      <img src="czerwona_panda.jpg" alt="Czerwona Panda – główny widok" class="main-img">
+      <div class="thumbnails">
+        <img src="czerwona_panda2.jpg" alt="Czerwona Panda – widok z boku">
+        <img src="czerwona_panda3.jpg" alt="Czerwona Panda – z bliska">
+      </div>
+    </div>
+    <div class="product-info">
+      <h2>Czerwona Panda</h2>
+      <p class="price">140 zł</p>
+      <p>
+        Maskotka Czerwona Panda, ręcznie szydełkowana z miękkiej włóczki pluszowej. Każda zabawka jest starannie wykonana, z detalami odwzorowującymi wygląd prawdziwej pandy czerwonej.
+Miękka, przyjazna dla dzieci i wspaniale sprawdzi się jako wyjątkowy prezent. Każdy egzemplarz jest unikatowy, można również zamówić wersję w indywidualnych kolorach.
+      </p>
+      <a href="kontakt.html" class="button">Zamów</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Maskotki Handmade</p>
+</footer>
+
+<script>
+  const mainImg = document.querySelector('.main-img');
+  document.querySelectorAll('.thumbnails img').forEach(thumbnail => {
+    thumbnail.addEventListener('click', () => {
+      mainImg.src = thumbnail.src;
+    });
+  });
+</script>
+
+</body>
+</html>
