@@ -103,33 +103,14 @@ button:hover {
   background: #b7654a;
 }
 
-/* ===== PRODUCTS ===== */
-.product {
-  background: #fff;
-  padding: 20px;
-  border-radius: 12px;
-  margin-bottom: 20px;
-  max-width: 300px;
-}
-
-.product img {
-  width: 100%;
-  border-radius: 10px;
-}
-
-.price {
-  font-weight: bold;
-  color: var(--accent-color);
-}
-
-/* ===== FOOTER ===== */
-footer {
-  text-align: center;
-  padding: 20px;
-}
-
-/* ===== RESPONSIVE ===== */
+/*респонсивность */
  @media (max-width: 768px) {
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+
 
   .main-nav {
     background-color: #f1e8e2; 
@@ -158,6 +139,81 @@ footer {
 
   .header-top {
     justify-content: center;
+  }
+}
+
+/*планшет*/
+@media (min-width: 769px) and (max-width: 1024px) {
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+  }
+
+  .product {
+    max-width: 100%;
+  }
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== RESPONSYWNOŚĆ ===== */
+
+/* Telefony */
+@media (max-width: 768px) {
+
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .main-nav {
+    background-color: #f1e8e2;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .main-nav a {
+    font-size: 16px;
+    padding: 8px 20px;
+    border-radius: 15px;
+    transition: background-color 0.3s;
+  }
+
+  .main-nav a:hover {
+    background-color: rgba(209, 122, 91, 0.15);
+  }
+
+  .header-top {
+    justify-content: center;
+  }
+}
+
+/* Tablety */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+  }
+
+  .product {
+    max-width: 100%;
   }
 }
 
@@ -289,3 +345,4 @@ nav a.active {
   transform: scale(1.1);
   box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
+
